@@ -1007,7 +1007,13 @@
             "index": 0
           }
         ],
-        []
+        [
+          {
+            "node": "Respuesta de contingencia",
+            "type": "main",
+            "index": 0
+          }
+        ]
       ]
     },
     "Registrar derivación (Sheets)": {
@@ -1100,7 +1106,7 @@
     "executionOrder": "v1",
     "binaryMode": "separate"
   },
-  "versionId": "75f63643-30e4-4412-8743-537e8b8412ea",
+  "versionId": "c1f8e92d-e419-4d68-b4a8-86028f5b9921",
   "meta": {
     "templateCredsSetupCompleted": true,
     "instanceId": "2d8649a3aa24647a0b2c2f9977c5415a7448b07364c80165e97854b50865a08a"
